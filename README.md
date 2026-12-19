@@ -4,8 +4,10 @@
 ####função média para verficar notas dos alunos
 ####comando for para repetir a função média para todos os alunos
 ####comando print para imprimir o resultado da função média para todos os alunos
-<div align="center">
-  
+
+
+</div>
+
   <h1>Olá! Eu sou [marcos] 👋</h1>
   <p><strong>Desenvolvedor(a) | Entusiasta de Tecnologia | [programação em python,html,css e javascript]</strong></p>
 </div>
